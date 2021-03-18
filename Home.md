@@ -4,11 +4,11 @@ This project is about demonstration of hello world servlet deployed to Tomcat se
 
 Here are the Screenshots of the Application.
 
-HelloWorldServlet.java
+**HelloWorldServlet.java**
 
 ![](https://github.com/gangareddynachu/CS651_Exercise_ServletBegin/blob/main/Screenshots/ServletCode.JPG)
 
-Application Running
+**Application Running**
 
 ![]( https://github.com/gangareddynachu/CS651_Exercise_ServletBegin/blob/main/Screenshots/ServletRunning.JPG)
 
@@ -18,7 +18,7 @@ Application Running
 
 
 
-Author ::
+**Author ::**
 Gangareddy Nachu -gnachu@horizon.csueastbay.edu
 
 
