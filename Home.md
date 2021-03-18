@@ -18,7 +18,7 @@ Application Running
 
 
 
-Author
+Author ::
 Gangareddy Nachu -gnachu@horizon.csueastbay.edu
 
 
